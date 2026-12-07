@@ -18,7 +18,7 @@ end
 
 # ╔═╡ a5c0677f-5bdc-41fc-8a95-2dd96f960186
 begin
-	using Latexify, LaTeXStrings, PlutoUI, DataFrames, PrettyTables, CSV
+	using Latexify, LaTeXStrings, PlutoUI, DataFrames
 	Text("Packages are loaded.")
 end
 
@@ -50,7 +50,7 @@ md"### 9C.5.8.2(b) -> Equation(9C.5)"
 
 # ╔═╡ 329f031c-18d7-4aaf-ac60-efeedaf51ed1
 md"### Equation(9C.84)
-reference stress parameter for circumferential 
+reference stress parameter for circumferential
 cracks to account for pressure loading
 
 for 2 ≤ Ri / t ≤ 20 "
@@ -60,15 +60,15 @@ md"### Equation(9C.78)
 membrane stress based on equivalent stress"
 
 # ╔═╡ ad2153c7-3922-493d-95b7-74e7e41d6d36
-md"### Equation(9C.79) 
+md"### Equation(9C.79)
 reference stress parameter "
 
 # ╔═╡ 1de52ddc-811b-4bbb-8528-259018dfd264
-md"### Equation(9C.80) 
+md"### Equation(9C.80)
 reference stress parameter "
 
 # ╔═╡ fd185924-087c-45a8-8fbb-e8edcdfbe515
-md"### Equation(9C.81) 
+md"### Equation(9C.81)
 reference stress parameter"
 
 # ╔═╡ f68ee143-dc12-4c4e-88de-2d81a3c8223e
@@ -76,7 +76,7 @@ md"### Equation(9C.82)
 circumferential membrane stress, with internal pressure "
 
 # ╔═╡ 4acb972c-c6f7-4752-9676-0f8f6fbcb8fd
-md"### Equation(9C.83) 
+md"### Equation(9C.83)
 longitudinal membrane stress, not internal pressure"
 
 # ╔═╡ 36357dab-31bc-433e-96d8-ccc1df4b7ea0

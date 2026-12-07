@@ -1,4 +1,6 @@
 @testset "Thread" begin
+    RCSCCL3 = FFS.RCSCCL3
+    RCSCCE1 = FFS.RCSCCE1
 
     @test RCSCCL3.P_m(1, 2, 3, 4, 5) == 5
     @test RCSCCL3.P_b(123123, 2, 2, 20/9, 15/6) == -4
@@ -19,5 +21,5 @@
     @test isapprox(RCSCCE1.P_meq(34.3169226, 14.61783), 29.827725, atol = 1e-4)
     @test isapprox(RCSCCE1.σ_ref(
         12.7777, 1.4635, 1.172956, 29.827725, 0.160613), 57.60369, atol = 1e-4)
-        
+
 end

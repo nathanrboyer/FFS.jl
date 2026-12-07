@@ -18,7 +18,7 @@ end
 
 # ╔═╡ a5c0677f-5bdc-41fc-8a95-2dd96f960186
 begin
-	using Latexify, LaTeXStrings, PlutoUI, DataFrames, PrettyTables, CSV
+	using Latexify, LaTeXStrings, PlutoUI, DataFrames
 	Text("Packages are loaded.")
 end
 
@@ -107,7 +107,7 @@ remove_arguments(@latexrun λ_a(c, R_i, a) = 1.818 * c / (sqrt(R_i * a)) )
 # ╔═╡ eaf80d6a-1169-4611-845b-c66239f38260
 remove_arguments(@latexrun M_t(λ_a) =
     ((1.02 + 0.4411 * λ_a ^ 2 + 0.006124 * λ_a ^ 4) /
-    (1.0 + 0.02642 * λ_a ^ 2.0 + 1.533 * 10 ^ -6 * λ_a ^ 4)) ^ 0.5 
+    (1.0 + 0.02642 * λ_a ^ 2.0 + 1.533 * 10 ^ -6 * λ_a ^ 4)) ^ 0.5
                 )
 
 # ╔═╡ 8b88e0b5-3ae5-4e51-a3b0-024ed9d2cd8f

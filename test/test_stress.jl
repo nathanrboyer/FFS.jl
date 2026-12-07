@@ -1,5 +1,6 @@
 @testset "Stress Intensity" begin
-
+    WFMFSC = FFS.WFMFSC
+    KPSCE3 = FFS.KPSCE3
     a_c = [0.5, 1.2]
     @test WFMFSC.Q.(a_c) == KPSCE3.Q.(a_c)
     Q = 1.74975
@@ -17,5 +18,4 @@
         x, a, 0.573990, 3, -7.468608), 0.4733647, atol = 1e-4)
     @test isapprox(WFMFSC.h_0(
         x, a, -25.81242, 71.99977, -47.18734), 5.2090165, atol = 1e-4)
-
 end

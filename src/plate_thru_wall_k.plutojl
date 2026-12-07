@@ -18,7 +18,7 @@ end
 
 # ╔═╡ a5c0677f-5bdc-41fc-8a95-2dd96f960186
 begin
-	using Latexify, LaTeXStrings, PlutoUI, DataFrames, PrettyTables, CSV
+	using Latexify, LaTeXStrings, PlutoUI, DataFrames
 	Text("Packages are loaded.")
 end
 
@@ -65,12 +65,12 @@ function remove_arguments(s::LaTeXString)
 end
 
 # ╔═╡ 7c99553d-e00b-4c9b-948f-7164948ee4ba
-remove_arguments(@latexrun K_I(σ_m, p_c, M_b, σ_b, c, f_w) = 
+remove_arguments(@latexrun K_I(σ_m, p_c, M_b, σ_b, c, f_w) =
 	((σ_m + p_c) + M_b * σ_b) * sqrt(pi * c) * f_w
 				)
 
 # ╔═╡ 5ca2ee9b-05d0-464e-9199-5be3469d8529
-remove_arguments(@latexrun M_b(ψ) = 
+remove_arguments(@latexrun M_b(ψ) =
 	(0.302327 + 70.50193 * ψ + 110.305 * ψ ^ 2) /
 		(1.0 + 110.96 * ψ + 98.7089 * ψ ^ 2 + 0.753594 * ψ ^ 3)
 				)

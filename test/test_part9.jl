@@ -1,5 +1,6 @@
 @testset "Part 9" begin
 
+    Part9 = FFS.Part9
     @test Part9.σ_f(10, 20) == 15
     @test Part9.Lpr_max(1, 2) == 0.5
     @test Part9.Kr_max(0) == 1

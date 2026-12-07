@@ -1,6 +1,6 @@
 """Load FFS-1 2021 tables for fracture calculations"""
 function load_ffs_tables()
-        
+
     xi_9_3 = load_table_9_3() #plasticity table
     #interp_xi_9_3(xi9_3, 0.2, 3)
 
@@ -68,12 +68,12 @@ function load_ffs_tables()
     G_9B_2_form2 = load_table_9B_2_form2(
     raw"S:\AIP Engineering\BPV\FFS-1_2021_Tables.xlsx",
     "Table 9B.2 Form 2"
-    )       
+    )
 
     return (
         ξ = xi_9_3,
         Fref = Fref_9C_3,
-        G11 = G_9B_11, 
+        G11 = G_9B_11,
         G12 = G_9B_12,
         G13 = G_9B_13,
         G2_F1 = G_9B_2_form1,
@@ -81,51 +81,6 @@ function load_ffs_tables()
     )
 end
 export load_ffs_tables
-
-#TODO borrowed, can be merged
-function extractunits(s::AbstractString; keep_parentheses::Bool=false)::String
-    if occursin("(", s) && occursin(")", s)
-        units = match(r"\(.*\)", s).match
-    else
-        units = "()"
-    end
-    if !(keep_parentheses)
-        units = strip(units, ['(',')'])
-    end
-    return units
-end
-export extractunits
-
-"""
-    convert_fea_to_ksi(σ_fea, σ_units) -> (σ_fea, σ_units)
-
-Converts FEA stress values from psi to ksi, or ensures already in ksi.
-"""
-function convert_fea_to_ksi(σ_fea, σ_units) #TODO borrowed, can be merged
-    if σ_units == "psi"
-        σ_fea = σ_fea ./ 1000
-        σ_units = "ksi"
-    elseif σ_units == "ksi"
-    else
-        throw(ArgumentError("Only psi and ksi stress units are supported for verification data."))
-    end
-    return σ_fea, σ_units
-end
-export convert_fea_to_ksi
-
-function read_fracture_stress(file_location) #TODO borrowed, can be merged
-    df = DataFrame(CSV.File(file_location))
-    s_column_name = only(names(df, r"S "))
-    σ_column_name = only(names(df, r"Stress "))
-    s = df[:, s_column_name]
-    σ = df[:, σ_column_name]
-    s_units = extractunits(s_column_name)
-    σ_units = extractunits(σ_column_name)
-    return (s, σ, s_units, σ_units)
-end
-export read_fracture_stress
-
-
 
 # ------------------------------------------------------------
 # Utility: clamp extrapolation to table bounds
@@ -141,7 +96,7 @@ const CLAMP = Interpolations.Flat()
 function load_table_9_3()
     filename = raw"S:\AIP Engineering\BPV\FFS-1_2021_Tables.xlsx"
     sheetname = "Table 9.3 Plasticity"
-    
+
     xf = XLSX.readxlsx(filename)
     sheet = xf[sheetname]
 

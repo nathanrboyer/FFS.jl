@@ -1,5 +1,5 @@
 @testset "Bore" begin
-
+    RCSCLE3 = FFS.RCSCLE3
     @test RCSCLE3.P_b_internal(100) == 50
     @test RCSCLE3.P_m(2, 3, 4) == 1.5
     @test isapprox(RCSCLE3.g(0.5, 0.75, 0.00385), 0.9999995, atol = 1e-8)

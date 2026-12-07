@@ -18,7 +18,7 @@ end
 
 # ╔═╡ a5c0677f-5bdc-41fc-8a95-2dd96f960186
 begin
-	using Latexify, LaTeXStrings, PlutoUI, DataFrames, PrettyTables, CSV
+	using Latexify, LaTeXStrings, PlutoUI, DataFrames
 	Text("Packages are loaded.")
 end
 
@@ -55,11 +55,11 @@ md"### Equation (9C.90)
 primary membrane stress component based on equivalent stress"
 
 # ╔═╡ 4f3b6f08-af1a-4497-9cdb-5aed45482406
-md"### Equation (9C.91) 
+md"### Equation (9C.91)
 reference stress parameter"
 
 # ╔═╡ f0787a85-b60e-45c6-ac6f-34b3821a501f
-md"### Equation (9C.92) 
+md"### Equation (9C.92)
 reference stress parameter"
 
 # ╔═╡ 75b1d5d0-c322-4dcb-b7c7-298abb7e22ef
@@ -76,7 +76,7 @@ reference stress parameter"
 
 # ╔═╡ 68297955-22c8-483b-a275-56cca5f26442
 md"### Equation(9C.96)
-radial local coordinate originating at the internal 
+radial local coordinate originating at the internal
 surface of the component or a reference stress parameter"
 
 # ╔═╡ 0d487a5e-84df-4b27-b2fb-7309e79c1e91
@@ -88,7 +88,7 @@ md"### Equation(9C.98)
 half-angle of the crack, for an external crack"
 
 # ╔═╡ 7e78b15d-d5f9-4bb6-8622-60551de25ad8
-md"### Equation (9C.99) 
+md"### Equation (9C.99)
 reference stress parameter for circumferential cracks
 to account for pressure loading.
 
@@ -133,7 +133,7 @@ remove_arguments(@latexrun P_meq(σ_mc, σ_ml) =
 				)
 
 # ╔═╡ e03049c4-62f0-4f1f-84b8-112c10152c9d
-remove_arguments(@latexrun Z(ψ, x, θ, τ) = 
+remove_arguments(@latexrun Z(ψ, x, θ, τ) =
 	((2 * ψ) / π - (x * θ) / π * ((2 - 2 * τ + x * τ) / (2 - τ))) ^ -1
 				)
 
@@ -146,7 +146,7 @@ remove_arguments(@latexrun α(a, t, c) =
 				)
 
 # ╔═╡ bbb04c05-89ae-4ec7-8b28-09cf025ae22c
-remove_arguments(@latexrun A(x, τ) = 
+remove_arguments(@latexrun A(x, τ) =
 	x * (((1 - τ) * (2 - 2 * τ + x * τ) + (1 - τ + x * τ)^ 2) /
 (2 * (1 + (2 - τ) * (1 - τ))))
 				)
@@ -158,7 +158,7 @@ remove_arguments(@latexrun τ(t, R_o) = t / R_o )
 remove_arguments(@latexrun x(a, t) = a / t )
 
 # ╔═╡ f5293391-4afa-43a1-9f98-1df3d8f61442
-remove_arguments(@latexrun θ_in(c, R_i) = 
+remove_arguments(@latexrun θ_in(c, R_i) =
 	(π * c) / (4 * R_i)
 				)
 

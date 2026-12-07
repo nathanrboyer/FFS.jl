@@ -18,7 +18,7 @@ end
 
 # ╔═╡ a5c0677f-5bdc-41fc-8a95-2dd96f960186
 begin
-	using Latexify, LaTeXStrings, PlutoUI, DataFrames, PrettyTables, CSV
+	using Latexify, LaTeXStrings, PlutoUI, DataFrames
 	Text("Packages are loaded.")
 end
 
@@ -42,7 +42,7 @@ md"### 9C.3.3 -> Equation(9C.29)
 reference stress parameter"
 
 # ╔═╡ 7f939ba7-132c-4e0f-8771-305beeb01f1f
-md"### Equation (9C.31) 
+md"### Equation (9C.31)
 reference stress solution for Plate - Pin Jointed - repurposed as infinite"
 
 # ╔═╡ 2b26924d-8c16-4482-814f-43f5c8ecd62e
@@ -68,7 +68,7 @@ end
 remove_arguments(@latexrun α(a, t) = a / t)
 
 # ╔═╡ f0a8525b-8257-4e9d-bbab-d7ea796d3072
-remove_arguments(@latexrun σ_ref(P_b, P_m, α) = 
+remove_arguments(@latexrun σ_ref(P_b, P_m, α) =
 	(P_b + 3 * P_m * α +
 		((P_b + 3 * P_m * α) ^ 2 + 9 * P_m ^ 2 * (1 - α) ^ 2) ^ 0.5) /
 		(3 * (1 - α) ^ 2)
